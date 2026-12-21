@@ -166,6 +166,28 @@
         "name": "ExampleProvider"
     },
     {
+        "fileHash": "sha256-f4eb413443729a54c8385f9fc0d4b97fab6df3c8150514ba629c70704304f3a1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 19780,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Cartoon"
+        ],
+        "version": 1,
+        "internalName": "FenixFlix",
+        "description": "FenixFlix - Filmes, S\u00e9ries e Animes Dublados e Legendados",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/FenixFlix.cs3",
+        "name": "FenixFlix"
+    },
+    {
         "iconUrl": "https://www.gashita.info/favicon.ico",
         "fileHash": "sha256-5220689269659cacbca472f2045c1d46547b09e7f5c978c6270b030d45d9e5d8",
         "apiVersion": 1,
