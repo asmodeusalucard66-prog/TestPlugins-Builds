@@ -228,7 +228,7 @@
         "name": "MeusAnimes"
     },
     {
-        "fileHash": "sha256-33f2453b56ac973b376636c7c5a96de479445a2345b10ac7719c80d8ee08a58b",
+        "fileHash": "sha256-9d170a445ce2767695785af071e52814b9464ecf20ed2cf56b8c12f26c194cf0",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
         "fileSize": 20615,
@@ -243,7 +243,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "StremioBR",
         "description": "StremioBR - FenixFlix, CineLivre, FrostStream, AIOStreams, Torrentio e Brazuca",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/StremioBR.cs3",
