@@ -3,6 +3,6 @@
   "description": "Meus Animes Brasil",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://https://githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/plugins.json"
+    "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/plugins.json"
   ]
 }
