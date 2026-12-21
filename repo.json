@@ -1,0 +1,8 @@
+{
+  "name": "01 - Meus Animes Brasil",
+  "description": "Meus Animes Brasil",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://githubusercontent.com"
+  ]
+}
