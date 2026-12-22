@@ -1,6 +1,6 @@
 [
     {
-        "fileHash": "sha256-1ab43c6ba320e3ad84e03ed0e009e8281600f06b7186a565a4fc35e56c2c7677",
+        "fileHash": "sha256-ea64820c013eeefdc18a633d95c73b1a32ddd05917ded680b7da9eb37b48e692",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
         "fileSize": 21479,
@@ -15,7 +15,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 2,
+        "version": 1,
         "internalName": "AIOStreams",
         "description": "AIOStreams - Comet e MediaFusion configurados em PT-BR",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/AIOStreams.cs3",
