@@ -382,10 +382,10 @@
         "name": "Tomato"
     },
     {
-        "fileHash": "sha256-80a60c04fd4b7f4dcf8ca6e40444a0b106a6ff2502eb1d071d228bb57e4c5a02",
+        "fileHash": "sha256-82a90bb8a3253625e45afe94393e3f6f7beb4bce5decbbf5ce20c75b3762ea0c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 21312,
+        "fileSize": 21313,
         "status": 1,
         "language": "pt-br",
         "authors": [
@@ -397,7 +397,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Torrentio",
         "description": "Torrentio - Torrents Dublados e Legendados em Portugu\u00eas",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Torrentio.cs3",
