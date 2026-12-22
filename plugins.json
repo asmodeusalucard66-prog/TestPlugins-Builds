@@ -166,7 +166,7 @@
         "name": "ExampleProvider"
     },
     {
-        "fileHash": "sha256-ad6c8d832a6797ad15539195938d2e45823007fa9b12405fc26f99571cc36e23",
+        "fileHash": "sha256-5956451ff9c5e7491e45758ed3424af1b45319be034bb19f5c8a64c6199c4983",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
         "fileSize": 21185,
@@ -181,7 +181,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "FenixFlix",
         "description": "FenixFlix - Filmes, S\u00e9ries e Animes Dublados e Legendados",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/FenixFlix.cs3",
