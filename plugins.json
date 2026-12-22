@@ -358,5 +358,27 @@
         "description": "Tomato Animes provider (auth via token)",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Tomato.cs3",
         "name": "Tomato"
+    },
+    {
+        "fileHash": "sha256-80a60c04fd4b7f4dcf8ca6e40444a0b106a6ff2502eb1d071d228bb57e4c5a02",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 21312,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Cartoon"
+        ],
+        "version": 1,
+        "internalName": "Torrentio",
+        "description": "Torrentio - Torrents Dublados e Legendados em Portugu\u00eas",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Torrentio.cs3",
+        "name": "Torrentio"
     }
 ]
