@@ -210,6 +210,28 @@
         "name": "FenixFlix"
     },
     {
+        "fileHash": "sha256-17eea6319fc0580dd647f289deed99276cc3d16c54c24cc092efaf24f138457b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 21312,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Cartoon"
+        ],
+        "version": 1,
+        "internalName": "FrostStream",
+        "description": "FrostStream - Filmes, S\u00e9ries e Animes Dublados e Legendados",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/FrostStream.cs3",
+        "name": "FrostStream"
+    },
+    {
         "iconUrl": "https://www.gashita.info/favicon.ico",
         "fileHash": "sha256-5220689269659cacbca472f2045c1d46547b09e7f5c978c6270b030d45d9e5d8",
         "apiVersion": 1,
