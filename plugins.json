@@ -147,6 +147,28 @@
         "name": "AnRoll"
     },
     {
+        "fileHash": "sha256-f20a46f743cad97a3834d523e33dab4d52766de89cd0b158b2214d068c6981ad",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 21334,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Cartoon"
+        ],
+        "version": 1,
+        "internalName": "Brazuca",
+        "description": "Brazuca Torrents - Filmes, S\u00e9ries e Animes Dublados e Legendados",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Brazuca.cs3",
+        "name": "Brazuca"
+    },
+    {
         "fileHash": "sha256-f5e29e19a603fd73a2a07b3436bfb011a2f9c4286e80a192c4b3afa382eab109",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
