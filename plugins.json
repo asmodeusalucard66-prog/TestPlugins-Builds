@@ -212,10 +212,10 @@
     },
     {
         "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
-        "fileHash": "sha256-f3b73d8aee02265b9930492a68b5a75716ebfb3e1c4f66d22943c23e650bbad0",
+        "fileHash": "sha256-d33bf4d8562fc3900e27d935b1b064238eef6c417a6067bd70970ebeeae12546",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 42249,
+        "fileSize": 42248,
         "status": 1,
         "language": "en",
         "authors": [
@@ -380,27 +380,5 @@
         "description": "Tomato Animes provider (auth via token)",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Tomato.cs3",
         "name": "Tomato"
-    },
-    {
-        "fileHash": "sha256-6795aa7d7ce53d9630370c0c00b96cf9679b0c105312b404b46759be6b2f5380",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 22291,
-        "status": 1,
-        "language": "pt-br",
-        "authors": [
-            "user"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Cartoon"
-        ],
-        "version": 2,
-        "internalName": "Torrentio",
-        "description": "Torrentio - Torrents Dublados e Legendados em Portugu\u00eas",
-        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Torrentio.cs3",
-        "name": "Torrentio"
     }
 ]
