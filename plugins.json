@@ -1,27 +1,5 @@
 [
     {
-        "fileHash": "sha256-e9d0e69219d533f2a2128a0d1c71e7d088c30a20e6997add043fb2b027be00b4",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 22422,
-        "status": 1,
-        "language": "pt-br",
-        "authors": [
-            "user"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Cartoon"
-        ],
-        "version": 2,
-        "internalName": "AIOStreams",
-        "description": "AIOStreams - Comet e MediaFusion configurados em PT-BR",
-        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/AIOStreams.cs3",
-        "name": "AIOStreams"
-    },
-    {
         "iconUrl": "https://animefire.one",
         "fileHash": "sha256-0026e45d6545f55b1f64f395bd6c6f9acb7cb930e5127538915a0eb3adeb3403",
         "apiVersion": 1,
