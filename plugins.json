@@ -210,10 +210,10 @@
         "name": "FenixFlix"
     },
     {
-        "fileHash": "sha256-69a52fffdd8db1e52e4c7030c18262f6aec85051780b2f3f9be32ca7565631aa",
+        "fileHash": "sha256-63541649ffb581f7a2d18b884adf886bd2a0c8bbddd9410946ed3843e1ba7494",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 21017,
+        "fileSize": 21213,
         "status": 1,
         "language": "pt-br",
         "authors": [
@@ -274,10 +274,10 @@
         "name": "Goyabu"
     },
     {
-        "fileHash": "sha256-ea6a2d634cb09b792121f7d1f446e159b11679cec50414c74f3cc33d38d52f7b",
+        "fileHash": "sha256-c53ac26e22b792be5a4e4035803ce72f95971c701a2aebb2c3e7e30b10e32e7f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 21333,
+        "fileSize": 21791,
         "status": 1,
         "language": "pt-br",
         "authors": [
@@ -290,7 +290,7 @@
             "Cartoon",
             "Live"
         ],
-        "version": 7,
+        "version": 8,
         "internalName": "IracemaFlix",
         "description": "IracemaFlix - Filmes, S\u00e9ries, Animes, Doramas e TV ao Vivo",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/IracemaFlix.cs3",
