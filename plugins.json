@@ -188,10 +188,10 @@
         "name": "ExampleProvider"
     },
     {
-        "fileHash": "sha256-90320fa61fdcbc0097995be7afb55fcaac7dd174450f3250be061ab70f8e1563",
+        "fileHash": "sha256-b4a5cf3001082a959e722a370c4222665dbbd5c7cc6932eb02423d2479f132a1",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 22467,
+        "fileSize": 23742,
         "status": 1,
         "language": "pt-br",
         "authors": [
@@ -210,10 +210,10 @@
         "name": "FenixFlix"
     },
     {
-        "fileHash": "sha256-3f05feeea22aa7f44ea1fcead6944e73f1a9a794865744447a943dd9f2761566",
+        "fileHash": "sha256-613ba409ec5e4ab0d601264622042f3596e80c10f428752c6f0b3fa1d3c0bf8c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 19370,
+        "fileSize": 21017,
         "status": 1,
         "language": "pt-br",
         "authors": [
@@ -225,7 +225,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "FrostStream",
         "description": "FrostStream - Filmes, S\u00e9ries e Animes Dublados e Legendados",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/FrostStream.cs3",
