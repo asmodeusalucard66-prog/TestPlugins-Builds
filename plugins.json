@@ -210,10 +210,10 @@
         "name": "FenixFlix"
     },
     {
-        "fileHash": "sha256-7617e12ec82a3e57ce933b57baaba3f8fbd8bd8302c0d4967af2a5fdfda41bab",
+        "fileHash": "sha256-3f05feeea22aa7f44ea1fcead6944e73f1a9a794865744447a943dd9f2761566",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 21312,
+        "fileSize": 19370,
         "status": 1,
         "language": "pt-br",
         "authors": [
