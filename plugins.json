@@ -125,10 +125,10 @@
         "name": "AnRoll"
     },
     {
-        "fileHash": "sha256-51aebd42d14a0b530fdab1132896eeeffd78dafcbf3572880858d289b2e4d09b",
+        "fileHash": "sha256-c7d7441567411627fb846b9d1461c6447273024292f59f8899422dd149ed1f8f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 21345,
+        "fileSize": 21048,
         "status": 1,
         "language": "pt-br",
         "authors": [
