@@ -210,7 +210,7 @@
         "name": "FenixFlix"
     },
     {
-        "fileHash": "sha256-613ba409ec5e4ab0d601264622042f3596e80c10f428752c6f0b3fa1d3c0bf8c",
+        "fileHash": "sha256-69a52fffdd8db1e52e4c7030c18262f6aec85051780b2f3f9be32ca7565631aa",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
         "fileSize": 21017,
@@ -225,7 +225,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "FrostStream",
         "description": "FrostStream - Filmes, S\u00e9ries e Animes Dublados e Legendados",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/FrostStream.cs3",
