@@ -274,10 +274,10 @@
         "name": "Goyabu"
     },
     {
-        "fileHash": "sha256-a710cbaf97410b69514f32730af6aa648e71d33c8d8871100e383fbc8cd14c11",
+        "fileHash": "sha256-4dbb4acf2f1c1052cb8392152717d0b424717f60f66f9fd3be5547fa46be2cfd",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 19864,
+        "fileSize": 20654,
         "status": 1,
         "language": "pt-br",
         "authors": [
