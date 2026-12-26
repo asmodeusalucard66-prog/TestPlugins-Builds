@@ -274,7 +274,7 @@
         "name": "Goyabu"
     },
     {
-        "fileHash": "sha256-4dbb4acf2f1c1052cb8392152717d0b424717f60f66f9fd3be5547fa46be2cfd",
+        "fileHash": "sha256-5099b16fbdd3b62529514ac67a911e087d78cfec8a29c3137033883e3a107258",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
         "fileSize": 20654,
@@ -290,7 +290,7 @@
             "Cartoon",
             "Live"
         ],
-        "version": 6,
+        "version": 7,
         "internalName": "IracemaFlix",
         "description": "IracemaFlix - Filmes, S\u00e9ries, Animes, Doramas e TV ao Vivo",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/IracemaFlix.cs3",
