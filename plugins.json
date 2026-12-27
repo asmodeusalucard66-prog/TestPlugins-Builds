@@ -297,6 +297,28 @@
         "name": "IracemaFlix"
     },
     {
+        "fileHash": "sha256-6b75df34b4bad0132b0b38ea319bb6d1c129197b7f2dbd40a92460299797695a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 21373,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Cartoon"
+        ],
+        "version": 1,
+        "internalName": "KingCine",
+        "description": "KingCine - Filmes e S\u00e9ries Dublados e Legendados at\u00e9 4K",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/KingCine.cs3",
+        "name": "KingCine"
+    },
+    {
         "fileHash": "sha256-a6f492afee0342b54f3302f4fdb4498de6ce9f920e6516e0169c862ee5beb270",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
@@ -315,6 +337,49 @@
         "description": "Meus Animes (Dublado e Legendado)",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/MeusAnimes.cs3",
         "name": "MeusAnimes"
+    },
+    {
+        "fileHash": "sha256-a6e992f12530c812cf30d7bb96f93573b2298312717df1f79ba8d42a32b2113b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 17233,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "Nika",
+        "description": "Nika - Animes Dublados e Legendados em Portugu\u00eas",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Nika.cs3",
+        "name": "Nika"
+    },
+    {
+        "fileHash": "sha256-b191b8848d898f8e484c1a0f48599d4ddae37cc9d65ce2d7df553741dd4976f9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 19625,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Cartoon"
+        ],
+        "version": 1,
+        "internalName": "PleiadesTorrents",
+        "description": "PleiadesTorrents - Filmes, S\u00e9ries e Animes Dublados via Torrent",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/PleiadesTorrents.cs3",
+        "name": "PleiadesTorrents"
     },
     {
         "fileHash": "sha256-4e1b2ea71399ef5087963a54160196d3c549ee24be071b788a281af2b7154a84",
