@@ -339,6 +339,25 @@
         "name": "MeusAnimes"
     },
     {
+        "fileHash": "sha256-c0339e79abaf95ccdc0d2290f9f69514e3f08f4da4477f9857ec57e123ad6328",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 15847,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "MicoLeaoDublado",
+        "description": "MicoLeaoDublado - Filmes Cl\u00e1ssicos e Lan\u00e7amentos Dublados",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/MicoLeaoDublado.cs3",
+        "name": "MicoLeaoDublado"
+    },
+    {
         "fileHash": "sha256-d9b41b7525a6dc9ba2fecfa6663d7da1c84f0709fcb4db7ee5f32b160a3cdf7c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
