@@ -339,7 +339,7 @@
         "name": "MeusAnimes"
     },
     {
-        "fileHash": "sha256-46badb4c4b822580cb7e17889873b2675afbf2e72c05d5f40f2e952f36aae030",
+        "fileHash": "sha256-33a66a89e768033bccb4b7c8d12974edde21e241ecf6ed6fd3fa8be452c696ad",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
         "fileSize": 20137,
@@ -353,7 +353,7 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "Nika",
         "description": "Nika - Animes Dublados e Legendados em Portugu\u00eas",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Nika.cs3",
