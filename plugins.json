@@ -126,10 +126,10 @@
     },
     {
         "iconUrl": "https://berryanimes.com",
-        "fileHash": "sha256-3097c000715d2c4fee273bb47518164b6a0757a01e85dad2183fe510c216f0df",
+        "fileHash": "sha256-60c10471b8d681750159da43c5f29a5c4a9ebf503347be806bb98c07f78d6e1e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 16221,
+        "fileSize": 18321,
         "status": 1,
         "language": "pt-br",
         "authors": [
