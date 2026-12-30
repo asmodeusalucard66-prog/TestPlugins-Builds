@@ -126,10 +126,10 @@
     },
     {
         "iconUrl": "https://berryanimes.com",
-        "fileHash": "sha256-375854562fbd1cf721475b211ac1dddd944bebe452e6c47666183ba207c26b25",
+        "fileHash": "sha256-3097c000715d2c4fee273bb47518164b6a0757a01e85dad2183fe510c216f0df",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 16220,
+        "fileSize": 16221,
         "status": 1,
         "language": "pt-br",
         "authors": [
@@ -140,7 +140,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "BerryAnimes",
         "description": "BerryAnimes - Animes e Filmes Dublados em PT-BR",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/BerryAnimes.cs3",
