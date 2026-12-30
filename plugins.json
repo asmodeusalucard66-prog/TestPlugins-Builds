@@ -125,28 +125,6 @@
         "name": "AnRoll"
     },
     {
-        "iconUrl": "https://berryanimes.com",
-        "fileHash": "sha256-60c10471b8d681750159da43c5f29a5c4a9ebf503347be806bb98c07f78d6e1e",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 18321,
-        "status": 1,
-        "language": "pt-br",
-        "authors": [
-            "user"
-        ],
-        "tvTypes": [
-            "Anime",
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 2,
-        "internalName": "BerryAnimes",
-        "description": "BerryAnimes - Animes e Filmes Dublados em PT-BR",
-        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/BerryAnimes.cs3",
-        "name": "BerryAnimes"
-    },
-    {
         "iconUrl": "https://dpdns.org",
         "fileHash": "sha256-6a5b081088b742e0c5723d9c7b6b6f6c8c53eb1301579bdbaf5ba8539f2ad21a",
         "apiVersion": 1,
