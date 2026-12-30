@@ -298,6 +298,28 @@
         "name": "Goyabu"
     },
     {
+        "iconUrl": "https://hinatasoul.com",
+        "fileHash": "sha256-6e1e95b57d046ceee788efab112772e19043beb609599bc8c8a664d342f61a51",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 51589,
+        "status": 1,
+        "language": "pt-br",
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "HinataSoul",
+        "description": "HinataSoul - Animes Dublados e Legendados em PT-BR",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/HinataSoul.cs3",
+        "name": "HinataSoul"
+    },
+    {
         "fileHash": "sha256-c53ac26e22b792be5a4e4035803ce72f95971c701a2aebb2c3e7e30b10e32e7f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
