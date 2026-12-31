@@ -149,6 +149,27 @@
         "name": "BestCine"
     },
     {
+        "iconUrl": "https://betteranime.io",
+        "fileHash": "sha256-be2d6aa04d64aa638d5abb0dd0be5f624d5b65d0cb5e43e300a2a0227577b04c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 27090,
+        "status": 1,
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "BetterAnime",
+        "description": "Animes online dublados e legendados em HD no BetterAnime",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/BetterAnime.cs3",
+        "name": "BetterAnime"
+    },
+    {
         "fileHash": "sha256-c7d7441567411627fb846b9d1461c6447273024292f59f8899422dd149ed1f8f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
