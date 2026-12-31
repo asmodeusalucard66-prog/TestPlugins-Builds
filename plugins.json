@@ -150,10 +150,10 @@
     },
     {
         "iconUrl": "https://betteranime.io",
-        "fileHash": "sha256-be2d6aa04d64aa638d5abb0dd0be5f624d5b65d0cb5e43e300a2a0227577b04c",
+        "fileHash": "sha256-05bc3fae63ecbb815455e9dc382e97e0ea3f5e6f04fb401b719ca826ea6993e7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 27090,
+        "fileSize": 27091,
         "status": 1,
         "authors": [
             "user"
@@ -163,7 +163,7 @@
             "AnimeMovie",
             "OVA"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "BetterAnime",
         "description": "Animes online dublados e legendados em HD no BetterAnime",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/BetterAnime.cs3",
