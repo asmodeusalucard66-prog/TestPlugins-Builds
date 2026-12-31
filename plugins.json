@@ -428,10 +428,10 @@
     },
     {
         "iconUrl": "https://www.redetoons.eu/favicon.ico",
-        "fileHash": "sha256-85938105e9ea62fa6b4909aaf13339ceefa791d42e3334b4538d90f8ff27cc01",
+        "fileHash": "sha256-6a527902bf2ae550105b3ec1224c64c00577956c58ed1de261baae6dada7fff6",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 27108,
+        "fileSize": 25816,
         "status": 1,
         "authors": [
             "user"
