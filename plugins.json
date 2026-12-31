@@ -150,10 +150,10 @@
     },
     {
         "iconUrl": "https://betteranime.io",
-        "fileHash": "sha256-05bc3fae63ecbb815455e9dc382e97e0ea3f5e6f04fb401b719ca826ea6993e7",
+        "fileHash": "sha256-96c1a4c084e1fdb6bbb4e847631483b4bf9547fab103b4bf8f13350ea009992a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 27091,
+        "fileSize": 27719,
         "status": 1,
         "authors": [
             "user"
