@@ -428,7 +428,7 @@
     },
     {
         "iconUrl": "https://www.redetoons.eu/favicon.ico",
-        "fileHash": "sha256-1a0cf2e1c0cb180e89fdacec9d1fb53a55a604011cdebde756d875d7c2eae8a6",
+        "fileHash": "sha256-03943b4908bb167bc0b1056ba3c3545ea99a8c88850133345f5bb3229d3cd0d9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
         "fileSize": 26172,
@@ -442,7 +442,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 4,
+        "version": 5,
         "internalName": "RedeToons",
         "description": "Filmes, S\u00e9ries, Novelas e Animes em HD no RedeToons",
         "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/RedeToons.cs3",
