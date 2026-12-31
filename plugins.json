@@ -299,10 +299,10 @@
     },
     {
         "iconUrl": "https://hinatasoul.com",
-        "fileHash": "sha256-97e28a48fe131ae6cc70240b145f91a6eeaaa9d458ff581d08117d5b9cfaf4f2",
+        "fileHash": "sha256-d1c10a0a08db4002199c270357093f641e060a65afa1030a6be0c81f5e84955a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 51589,
+        "fileSize": 52902,
         "status": 1,
         "language": "pt-br",
         "authors": [
