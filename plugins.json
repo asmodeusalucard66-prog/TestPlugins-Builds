@@ -341,6 +341,27 @@
         "name": "HinataSoul"
     },
     {
+        "iconUrl": "google.com",
+        "fileHash": "sha256-e8851e622971f8a36f2a57f394f70925e9b262c262b159544b1fb913497ddaa5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
+        "fileSize": 25244,
+        "status": 1,
+        "authors": [
+            "user"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "Homura",
+        "description": "Animes Legendados e Dublados em HD no Homura",
+        "url": "https://raw.githubusercontent.com/asmodeusalucard66-prog/TestPlugins-Builds/builds/Homura.cs3",
+        "name": "Homura"
+    },
+    {
         "fileHash": "sha256-c53ac26e22b792be5a4e4035803ce72f95971c701a2aebb2c3e7e30b10e32e7f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
