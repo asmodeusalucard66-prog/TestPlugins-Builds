@@ -342,10 +342,10 @@
     },
     {
         "iconUrl": "google.com",
-        "fileHash": "sha256-ed39e5f33df954f8a264ed8928d22ec6621743224432d23b4b8843d6317d5167",
+        "fileHash": "sha256-4f93b9d6f8c8c9471387b7d02d50afa9a69d3bbf985aef10113dbbeb73f52892",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asmodeusalucard66-prog/TestPlugins-Builds",
-        "fileSize": 25244,
+        "fileSize": 18411,
         "status": 1,
         "authors": [
             "user"
